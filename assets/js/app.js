@@ -22,30 +22,41 @@ async function loadMuscles() {
         muscles.forEach(m => {
 
             const card = document.createElement("div");
-            card.className = "muscle-card";
+            card.classList.add("card");
 
-            card.innerHTML = `
-                <div class="img">
-                    ${m.name} Illustration
-                </div>
+card.classList.add("card");
 
-                <h3>${m.name}</h3>
+card.innerHTML = `
 
-                <div class="count">
-                    ${m.exerciseCount} Exercises
-                </div>
+<img src="assets/images/${m.image}" alt="${m.name}">
 
-                <div class="explore">
-                    Explore →
-                </div>
-            `;
+<div class="card-body">
 
-            card.addEventListener("click", () => {
+<div class="card-header">
 
-                window.location.href =
-                    `pages/muscle.html?muscle=${m.id}`;
+<div class="card-title">
 
-            });
+${m.name}
+
+</div>
+
+<div class="arrow">
+
+→
+
+</div>
+
+</div>
+
+<div class="card-count">
+
+${m.exerciseCount} Exercises
+
+</div>
+
+</div>
+
+`;
 
             muscleGrid.appendChild(card);
 

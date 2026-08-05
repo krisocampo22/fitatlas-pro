@@ -1,12 +1,53 @@
 [
   {
-    "id": "bench-press",
-    "muscle": "chest",
-    "name": "Barbell Bench Press",
-    "equipment": "Barbell",
-    "difficulty": "Intermediate",
-    "type": "Compound"
-  },
+  "id": "bench-press",
+  "muscle": "Chest",
+
+  "name": "Barbell Bench Press",
+
+  "thumbnail": "bench-press.png",
+
+  "guide": "bench-press-guide.png",
+
+  "equipment": "Barbell",
+
+  "difficulty": "Intermediate",
+
+  "primaryMuscle": "Chest",
+
+  "secondaryMuscles": [
+    "Front Delts",
+    "Triceps"
+  ],
+
+  "description": "The barbell bench press is one of the best compound movements for building upper-body strength and chest muscle mass.",
+
+  "instructions": [
+    "Lie flat on the bench with your eyes directly under the bar.",
+    "Grip the bar slightly wider than shoulder width.",
+    "Lower the bar slowly until it touches the middle of your chest.",
+    "Press the bar upward until your arms are fully extended."
+  ],
+
+  "tips": [
+    "Keep your shoulder blades squeezed together.",
+    "Keep your feet firmly planted on the floor.",
+    "Control both the lowering and pressing phases."
+  ],
+
+  "mistakes": [
+    "Bouncing the bar off your chest.",
+    "Lifting your hips off the bench.",
+    "Flaring your elbows excessively."
+  ],
+
+  "variations": [
+    "Incline Bench Press",
+    "Decline Bench Press",
+    "Dumbbell Bench Press",
+    "Push-up"
+  ]
+},
   {
     "id": "incline-bench-press",
     "muscle": "chest",

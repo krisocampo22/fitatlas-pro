@@ -1,3 +1,10 @@
+@import url("tokens.css");
+
+@import url("components/card.css");
+@import url("components/button.css");
+@import url("components/navbar.css");
+@import url("components/search.css");
+@import url("components/card.css");
 body{margin:0;background:#0d1117;color:#fff;font-family:Inter,sans-serif}
 .nav{display:flex;justify-content:space-between;align-items:center;padding:24px 60px;border-bottom:1px solid #1f2937}
 .logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:24px}.logo b{color:#3b82f6}
