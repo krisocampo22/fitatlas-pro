@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "chest",
+    "name": "Chest",
+    "image": "assets/images/muscles/chest.webp",
+    "exerciseCount": 247
+  },
+  {
+    "id": "back",
+    "name": "Back",
+    "image": "assets/images/muscles/back.webp",
+    "exerciseCount": 221
+  },
+  {
+    "id": "biceps",
+    "name": "Biceps",
+    "image": "assets/images/muscles/biceps.webp",
+    "exerciseCount": 58
+  },
+  {
+    "id": "triceps",
+    "name": "Triceps",
+    "image": "assets/images/muscles/triceps.webp",
+    "exerciseCount": 49
+  },
+  {
+    "id": "shoulders",
+    "name": "Shoulders",
+    "image": "assets/images/muscles/shoulders.webp",
+    "exerciseCount": 97
+  },
+  {
+    "id": "legs",
+    "name": "Legs",
+    "image": "assets/images/muscles/legs.webp",
+    "exerciseCount": 180
+  },
+  {
+    "id": "glutes",
+    "name": "Glutes",
+    "image": "assets/images/muscles/glutes.webp",
+    "exerciseCount": 44
+  },
+  {
+    "id": "core",
+    "name": "Core",
+    "image": "assets/images/muscles/core.webp",
+    "exerciseCount": 73
+  }
+]

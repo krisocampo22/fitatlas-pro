@@ -1,0 +1,50 @@
+[
+  {
+    "id": "bench-press",
+    "muscle": "chest",
+    "name": "Barbell Bench Press",
+    "equipment": "Barbell",
+    "difficulty": "Intermediate",
+    "type": "Compound"
+  },
+  {
+    "id": "incline-bench-press",
+    "muscle": "chest",
+    "name": "Incline Bench Press",
+    "equipment": "Barbell",
+    "difficulty": "Intermediate",
+    "type": "Compound"
+  },
+  {
+    "id": "push-up",
+    "muscle": "chest",
+    "name": "Push-up",
+    "equipment": "Bodyweight",
+    "difficulty": "Beginner",
+    "type": "Compound"
+  },
+  {
+    "id": "lat-pulldown",
+    "muscle": "back",
+    "name": "Lat Pulldown",
+    "equipment": "Machine",
+    "difficulty": "Beginner",
+    "type": "Compound"
+  },
+  {
+    "id": "barbell-row",
+    "muscle": "back",
+    "name": "Barbell Row",
+    "equipment": "Barbell",
+    "difficulty": "Intermediate",
+    "type": "Compound"
+  },
+  {
+    "id": "dumbbell-curl",
+    "muscle": "biceps",
+    "name": "Dumbbell Curl",
+    "equipment": "Dumbbell",
+    "difficulty": "Beginner",
+    "type": "Isolation"
+  }
+]

@@ -1,0 +1,50 @@
+body{
+    background:#0d1117;
+    color:white;
+    font-family:Inter,sans-serif;
+}
+
+.page-header{
+    padding:40px;
+}
+
+.back-button{
+    color:#4f8cff;
+    text-decoration:none;
+}
+
+#muscleTitle{
+    margin-top:20px;
+    font-size:42px;
+}
+
+#exerciseContainer{
+    padding:40px;
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+    gap:20px;
+}
+
+.exercise-card{
+
+    background:#161b22;
+
+    border:1px solid #2b3240;
+
+    border-radius:18px;
+
+    padding:24px;
+
+    transition:.25s;
+
+    cursor:pointer;
+
+}
+
+.exercise-card:hover{
+
+    transform:translateY(-5px);
+
+    border-color:#4f8cff;
+
+}
